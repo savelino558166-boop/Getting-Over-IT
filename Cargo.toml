@@ -1,0 +1,12 @@
+[package]
+name = "GameProject"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "main"
+path = "/Users/siegfriedavelino/Rust/GameProject/src/main.rs"
+
+
+[dependencies]
+bevy = { version = "0.20.1", features = ["wav", "mp3"] }
